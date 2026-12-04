@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090b0d">
+  <meta name="description" content="أدهم محمد بيومي — تأسيس وإدارة الكافيهات في مصر من الفكرة إلى التشغيل، مع تصميم المكان وأنظمة الكاشير والإدارة.">
+  <title>ADHAM MOHAMED | Cafe Management & Design</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#090b0d;--panel:#111518;--panel2:#171d20;--gold:#d8b46a;--gold2:#f2d99b;--text:#f5f2eb;--muted:#a7aaa6;--line:rgba(216,180,106,.2);--green:#25d366}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--text);font-family:"Cairo",sans-serif;overflow-x:hidden}body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(ellipse at 12% 12%,rgba(216,180,106,.11),transparent 32%),radial-gradient(ellipse at 88% 45%,rgba(53,89,78,.12),transparent 35%),linear-gradient(145deg,#090b0d,#0d1112 55%,#080a0b)}
+    a{color:inherit;text-decoration:none}button{font:inherit}.container{width:min(1160px,calc(100% - 42px));margin:auto}.gold{color:var(--gold2)}.eyebrow{display:inline-flex;align-items:center;gap:10px;color:var(--gold2);font-size:12px;font-weight:800;letter-spacing:1.6px}.eyebrow:before{content:"";width:26px;height:1px;background:var(--gold)}
+    .nav-wrap{position:fixed;top:0;left:0;right:0;z-index:50;padding:14px 0;transition:.35s}.nav-wrap.scrolled{background:rgba(8,11,12,.88);backdrop-filter:blur(18px);border-bottom:1px solid var(--line);padding:8px 0}.nav{display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:12px;font-family:"DM Sans","Cairo",sans-serif;font-weight:800;letter-spacing:1px}.brand-mark{width:42px;height:42px;border:1px solid var(--gold);border-radius:13px;display:grid;place-items:center;color:var(--gold2);font-size:21px;box-shadow:inset 0 0 18px #d8b46a20,0 0 25px #d8b46a18}.brand small{display:block;font-family:"Cairo";font-size:9px;letter-spacing:2px;color:var(--muted);font-weight:600}.nav-links{display:flex;align-items:center;gap:27px;color:#d2d1ca;font-size:13px}.nav-links a{transition:.25s}.nav-links a:hover{color:var(--gold2)}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:1px solid var(--gold);background:linear-gradient(135deg,#f0d89e,#bd9148);color:#17130b;padding:12px 20px;border-radius:8px;font-weight:900;font-size:13px;transition:.3s;box-shadow:0 8px 30px #d8b46a20}.nav-cta:hover,.btn:hover{transform:translateY(-3px);box-shadow:0 12px 35px #d8b46a40}.menu-btn{display:none;background:none;border:1px solid var(--line);color:var(--gold2);border-radius:8px;padding:8px 11px;font-size:20px}
+    .hero{min-height:820px;padding:150px 0 85px;display:flex;align-items:center;position:relative}.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;align-items:center;gap:60px}.hero-copy{position:relative;z-index:2}.hero h1{font-size:clamp(40px,6vw,76px);line-height:1.22;margin:22px 0 20px;font-weight:900;letter-spacing:-2px}.hero h1 span{display:block;color:var(--gold2);text-shadow:0 0 35px #d8b46a30}.hero p{color:#b7bbb5;line-height:2.1;font-size:16px;max-width:620px;margin:0 0 30px}.hero-actions{display:flex;flex-wrap:wrap;gap:13px}.btn.secondary{background:transparent;color:var(--text);border-color:#62645c;box-shadow:none}.btn.secondary:hover{border-color:var(--gold);color:var(--gold2)}.hero-note{display:flex;align-items:center;gap:14px;margin-top:35px;color:#a9ada7;font-size:12px}.hero-note strong{color:var(--gold2);font-size:22px}.hero-visual{height:550px;position:relative;display:grid;place-items:center}.hero-frame{position:absolute;inset:24px 25px 24px 25px;border:1px solid #d8b46a65;border-radius:180px 180px 18px 18px;overflow:hidden;background:#171b1a;box-shadow:0 30px 100px #0009}.hero-frame:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#080b0bd9,transparent 55%),linear-gradient(120deg,#d8b46a1c,transparent 50%)}.hero-frame img{width:100%;height:100%;object-fit:cover;filter:saturate(.8);animation:slowZoom 18s ease-in-out infinite alternate}.hero-stamp{position:absolute;z-index:3;bottom:45px;right:-5px;background:#101514eF;border:1px solid var(--line);padding:18px 22px;border-radius:12px;box-shadow:0 15px 45px #0008}.hero-stamp b{display:block;color:var(--gold2);font-size:22px}.hero-stamp span{font-size:11px;color:#c2c3bc}.orbit{position:absolute;width:500px;height:500px;border:1px solid #d8b46a22;border-radius:50%;animation:spin 40s linear infinite}.orbit:before,.orbit:after{content:"";position:absolute;width:9px;height:9px;border-radius:50%;background:var(--gold);box-shadow:0 0 18px var(--gold)}.orbit:before{top:54px;right:74px}.orbit:after{bottom:65px;left:40px}
+    .section{padding:105px 0;position:relative}.section-head{max-width:690px;margin-bottom:48px}.section-head.center{text-align:center;margin-left:auto;margin-right:auto}.section-head h2{font-size:clamp(30px,4vw,48px);line-height:1.4;margin:14px 0 12px;font-weight:900}.section-head p{color:var(--muted);line-height:2;margin:0;font-size:14px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:50px}.stat{padding:23px;border:1px solid var(--line);background:linear-gradient(140deg,#171b1a,#0d1112);border-radius:12px}.stat strong{font-family:"DM Sans";font-size:32px;color:var(--gold2);display:block}.stat span{font-size:12px;color:var(--muted)}
+    .services{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.service{position:relative;padding:28px 25px 30px;background:linear-gradient(145deg,#171d1d,#101415);border:1px solid #ffffff10;border-radius:14px;min-height:245px;overflow:hidden;transition:.35s}.service:after{content:"";position:absolute;width:140px;height:140px;border:1px solid #d8b46a22;border-radius:50%;left:-65px;bottom:-75px;transition:.4s}.service:hover{transform:translateY(-8px);border-color:#d8b46a80;box-shadow:0 20px 55px #0007}.service:hover:after{transform:scale(1.5)}.service-icon{width:48px;height:48px;border:1px solid var(--line);border-radius:12px;display:grid;place-items:center;color:var(--gold2);font-size:22px;margin-bottom:20px;background:#d8b46a0b}.service h3{font-size:18px;margin:0 0 10px}.service p{font-size:13px;line-height:2;color:var(--muted);margin:0}
+    .split{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:center}.feature-visual{height:470px;position:relative}.feature-visual img{width:80%;height:100%;object-fit:cover;border-radius:12px;border:1px solid var(--line);filter:saturate(.8)}.feature-visual:after{content:"";position:absolute;inset:20px 20px auto auto;width:80%;height:100%;border:1px solid #d8b46a70;border-radius:12px;z-index:-1}.feature-tag{position:absolute;bottom:25px;left:0;background:#101514;border:1px solid var(--line);padding:18px 22px;border-radius:10px}.feature-tag b{color:var(--gold2);font-size:24px;display:block}.feature-tag span{font-size:11px;color:var(--muted)}.feature-copy h2{font-size:clamp(30px,4vw,46px);line-height:1.45;margin:14px 0}.feature-copy p{color:var(--muted);font-size:14px;line-height:2.2}.check-list{display:grid;grid-template-columns:1fr 1fr;gap:13px;margin-top:25px}.check{display:flex;gap:10px;align-items:flex-start;color:#deded7;font-size:13px}.check i{font-style:normal;color:var(--gold2);font-size:17px}
+    .process{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;counter-reset:step}.step{padding:24px 20px;border-top:1px solid var(--gold);background:linear-gradient(180deg,#171c1b,#0d1112);border-radius:0 0 12px 12px;counter-increment:step}.step:before{content:"0" counter(step);font-family:"DM Sans";color:var(--gold2);font-size:28px;font-weight:800}.step h3{font-size:16px;margin:14px 0 8px}.step p{color:var(--muted);font-size:12px;line-height:2;margin:0}
+    .gallery{display:grid;grid-template-columns:1fr 1fr;gap:18px}.gallery-card{height:390px;position:relative;overflow:hidden;border-radius:13px;border:1px solid var(--line);background:#151a19}.gallery-card img{width:100%;height:100%;object-fit:cover;transition:transform .8s;filter:saturate(.78)}.gallery-card:hover img{transform:scale(1.07)}.gallery-card:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#080b0be8,transparent 60%)}.gallery-label{position:absolute;z-index:2;bottom:25px;right:25px}.gallery-label b{font-size:20px;display:block}.gallery-label span{font-size:12px;color:#c0c1ba}
+    .systems{display:grid;grid-template-columns:1fr 1fr;gap:22px}.system-card{padding:30px;border:1px solid var(--line);border-radius:14px;background:linear-gradient(145deg,#171d1d,#0d1112);position:relative;overflow:hidden}.system-card h3{font-size:22px;margin:0 0 8px}.system-card p{font-size:13px;line-height:2;color:var(--muted)}.system-card .owner{color:var(--gold2);font-weight:800;font-size:12px;margin-top:18px}.system-card .sys-icon{font-size:28px;color:var(--gold2);margin-bottom:18px}.system-card a{display:inline-flex;margin-top:18px;color:var(--gold2);font-size:13px;font-weight:800;border-bottom:1px solid var(--gold);padding-bottom:5px}
+    .contact{padding:70px 0}.contact-box{position:relative;overflow:hidden;padding:55px;border:1px solid #d8b46a66;border-radius:18px;background:radial-gradient(circle at 85% 20%,#d8b46a20,transparent 35%),linear-gradient(135deg,#171d1c,#0c1011);text-align:center}.contact-box h2{font-size:clamp(29px,4vw,48px);margin:14px 0}.contact-box p{color:var(--muted);line-height:2;margin:0 auto 27px;max-width:650px}.contact-actions{display:flex;justify-content:center;gap:13px;flex-wrap:wrap}.contact-mini{display:flex;justify-content:center;gap:30px;flex-wrap:wrap;margin-top:30px;color:#c4c5be;font-size:12px}.contact-mini b{color:var(--gold2);direction:ltr;unicode-bidi:embed}
+    footer{border-top:1px solid #ffffff12;padding:28px 0;color:#858b86;font-size:11px}.footer-inner{display:flex;justify-content:space-between;gap:20px;align-items:center}.footer-brand{color:var(--gold2);font-family:"DM Sans";font-weight:800;letter-spacing:1px}
+    .wa-float{position:fixed;z-index:60;bottom:22px;left:22px;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:var(--green);color:#062b15;font-size:27px;box-shadow:0 8px 30px #25d36655;transition:.3s;animation:pulse 2.4s infinite}.wa-float:hover{transform:scale(1.1)}.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s ease}.reveal.visible{opacity:1;transform:none}.delay1{transition-delay:.12s}.delay2{transition-delay:.24s}.delay3{transition-delay:.36s}
+    @keyframes spin{to{transform:rotate(360deg)}}@keyframes slowZoom{to{transform:scale(1.1)}}@keyframes pulse{0%,100%{box-shadow:0 8px 30px #25d36655}50%{box-shadow:0 8px 42px #25d36699,0 0 0 10px #25d36612}}
+
+    /* PREMIUM MOTION LAYER */
+    html{scroll-behavior:smooth}
+    body{--pointer-x:50vw;--pointer-y:30vh}
+    body:after{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.12;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.16'/%3E%3C/svg%3E");mix-blend-mode:soft-light}
+    main,header,footer,.wa-float{position:relative;z-index:1}
+    .scroll-progress{position:fixed;top:0;right:0;height:2px;width:0;z-index:100;background:linear-gradient(90deg,#8d672d,#f6dfa6,#b58a42);box-shadow:0 0 14px #e5c47a;transform-origin:right}
+    .ambient-glow{position:fixed;z-index:0;pointer-events:none;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,#d8b46a12,transparent 68%);left:var(--pointer-x);top:var(--pointer-y);transform:translate(-50%,-50%);transition:opacity .35s;opacity:.7}
+    .intro-screen{position:fixed;inset:0;z-index:200;background:#080a0b;display:grid;place-items:center;transition:opacity .8s ease,visibility .8s ease}
+    .intro-screen.done{opacity:0;visibility:hidden;pointer-events:none}
+    .intro-inner{text-align:center;animation:introRise 1s cubic-bezier(.2,.8,.2,1) both}
+    .intro-emblem{width:78px;height:78px;margin:0 auto 22px;border:1px solid #d8b46a;border-radius:24px;display:grid;place-items:center;color:#f2d99b;font:800 36px "DM Sans";box-shadow:0 0 55px #d8b46a25,inset 0 0 25px #d8b46a18;animation:emblemPulse 2s ease-in-out infinite}
+    .intro-name{font:800 15px "DM Sans";letter-spacing:4px;color:#f4e4bd}
+    .intro-sub{font:600 9px "DM Sans";letter-spacing:3px;color:#8c8f88;margin-top:9px}
+    .intro-line{height:1px;width:180px;margin:25px auto 0;background:#252a27;overflow:hidden}
+    .intro-line:after{content:"";display:block;height:100%;width:45%;background:#e4c47f;box-shadow:0 0 15px #e4c47f;animation:loadingLine 1.4s ease-in-out infinite}
+    .hero-copy>*{animation:heroEnter .9s both}
+    .hero-copy>*:nth-child(1){animation-delay:.12s}.hero-copy>*:nth-child(2){animation-delay:.24s}.hero-copy>*:nth-child(3){animation-delay:.38s}.hero-copy>*:nth-child(4){animation-delay:.52s}.hero-copy>*:nth-child(5){animation-delay:.68s}
+    .hero-frame{transform-style:preserve-3d;will-change:transform;transition:transform .25s ease-out,box-shadow .5s}
+    .hero-frame:before{content:"";position:absolute;z-index:2;inset:-70% -40%;background:linear-gradient(110deg,transparent 42%,#fff2 50%,transparent 58%);transform:translateX(-80%) rotate(12deg);animation:lightSweep 7s ease-in-out infinite;pointer-events:none}
+    .hero-frame img{transform:scale(1.03);transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
+    .hero-visual:hover .hero-frame img{transform:scale(1.12)}
+    .hero-stamp{animation:floatBadge 5s ease-in-out infinite}
+    .orbit{animation:spin 55s linear infinite,orbitBreath 5s ease-in-out infinite}
+    .service,.stat,.step,.system-card,.gallery-card,.contact-box{transform-style:preserve-3d;will-change:transform}
+    .service:before,.system-card:before{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;background:radial-gradient(360px circle at var(--mx,50%) var(--my,50%),#e8c98218,transparent 45%);transition:opacity .35s}
+    .service:hover:before,.system-card:hover:before{opacity:1}
+    .service-icon{transition:transform .45s cubic-bezier(.2,.8,.2,1),background .35s,box-shadow .35s}
+    .service:hover .service-icon{transform:translateY(-5px) rotate(-8deg) scale(1.08);background:#d8b46a20;box-shadow:0 8px 25px #d8b46a18}
+    .gallery-card img{will-change:transform}
+    .gallery-card:before{content:"";position:absolute;z-index:1;inset:0;border:1px solid transparent;border-radius:inherit;transition:inset .5s,border-color .5s;pointer-events:none}
+    .gallery-card:hover:before{inset:12px;border-color:#e7c77e99}
+    .btn{position:relative;overflow:hidden;isolation:isolate}
+    .btn:before{content:"";position:absolute;z-index:-1;top:-80%;left:-40%;width:35%;height:260%;background:#fff8;transform:rotate(25deg) translateX(-240%);transition:transform .7s}
+    .btn:hover:before{transform:rotate(25deg) translateX(520%)}
+    .reveal{filter:blur(5px);transition:opacity .85s ease,transform .85s cubic-bezier(.2,.75,.2,1),filter .85s ease}
+    .reveal.visible{filter:blur(0)}
+    .reveal.from-left{transform:translateX(-35px)}.reveal.from-right{transform:translateX(35px)}
+    .reveal.from-left.visible,.reveal.from-right.visible{transform:translateX(0)}
+    .section-head.center.reveal{transform:translateY(25px) scale(.98)}.section-head.center.reveal.visible{transform:translateY(0) scale(1)}
+    .wa-float{transition:transform .3s cubic-bezier(.2,.8,.2,1),box-shadow .3s}
+    .wa-float:after{content:"";position:absolute;inset:-7px;border:1px solid #25d36680;border-radius:50%;animation:waRing 2.2s ease-out infinite}
+    @keyframes introRise{from{opacity:0;transform:translateY(22px) scale(.96)}to{opacity:1;transform:none}}
+    @keyframes emblemPulse{0%,100%{box-shadow:0 0 35px #d8b46a20,inset 0 0 20px #d8b46a12}50%{box-shadow:0 0 65px #d8b46a55,inset 0 0 30px #d8b46a25}}
+    @keyframes loadingLine{0%{transform:translateX(220%)}100%{transform:translateX(-240%)}}
+    @keyframes heroEnter{from{opacity:0;transform:translateY(24px);filter:blur(7px)}to{opacity:1;transform:none;filter:blur(0)}}
+    @keyframes lightSweep{0%,60%{transform:translateX(-100%) rotate(12deg)}85%,100%{transform:translateX(100%) rotate(12deg)}}
+    @keyframes floatBadge{0%,100%{transform:translateY(0)}50%{transform:translateY(-11px)}}
+    @keyframes orbitBreath{0%,100%{opacity:.65}50%{opacity:1}}
+    @keyframes waRing{0%{transform:scale(.8);opacity:.8}100%{transform:scale(1.5);opacity:0}}
+    @media(min-width:1100px){.hero-grid{perspective:1200px}.hero-visual{transform-style:preserve-3d}.service,.system-card,.gallery-card{transition:transform .45s cubic-bezier(.2,.8,.2,1),border-color .35s,box-shadow .35s}}
+    @media(max-width:900px){.ambient-glow{display:none}.hero-frame:before{animation-duration:10s}}
+    @media(max-width:680px){
+      .intro-emblem{width:66px;height:66px;border-radius:20px;font-size:30px}
+      .intro-name{font-size:13px;letter-spacing:3px}
+      .hero-copy>*{animation-duration:.7s}
+      .hero-frame{border-radius:140px 140px 14px 14px}
+      .hero-stamp{animation-duration:6s}
+      .reveal{filter:none;transform:translateY(20px)}
+      .reveal.from-left,.reveal.from-right{transform:translateY(20px)}
+      .reveal.visible,.reveal.from-left.visible,.reveal.from-right.visible{transform:none}
+      .service:hover,.system-card:hover,.gallery-card:hover{transform:none}
+      .btn:active{transform:scale(.97)}
+    }
+    @media(prefers-reduced-motion:reduce){
+      .intro-screen{display:none!important}.scroll-progress{display:none}
+      .ambient-glow{display:none}
+      .hero-copy>*,.hero-stamp,.hero-frame:before,.orbit,.wa-float:after{animation:none!important}
+      .reveal{filter:none!important;opacity:1!important;transform:none!important}
+      .btn:before{display:none}
+    }
+
+    @media(max-width:900px){.hero-grid{gap:25px}.hero-visual{height:460px}.orbit{width:410px;height:410px}.services{grid-template-columns:repeat(2,1fr)}.split{gap:35px}.process{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:680px){.container{width:min(100% - 30px,540px)}.nav-links{display:none;position:absolute;top:65px;right:15px;left:15px;background:#101514;border:1px solid var(--line);padding:18px;border-radius:12px;flex-direction:column;align-items:stretch;gap:0}.nav-links.open{display:flex}.nav-links a{padding:12px 5px;border-bottom:1px solid #ffffff0d}.nav-links a:last-child{border:0}.nav-cta{display:none}.menu-btn{display:block}.hero{padding:120px 0 55px;min-height:auto}.hero-grid{grid-template-columns:1fr;gap:32px}.hero h1{font-size:43px;letter-spacing:-1px}.hero p{font-size:14px}.hero-visual{height:390px;max-width:430px;width:100%;margin:auto}.hero-frame{inset:15px 30px}.orbit{width:350px;height:350px}.hero-stamp{bottom:20px;right:0}.hero-note{margin-top:25px}.section{padding:72px 0}.stats{margin-top:30px;gap:8px}.stat{padding:14px}.stat strong{font-size:25px}.stat span{font-size:10px}.services{grid-template-columns:1fr}.service{min-height:0}.split{grid-template-columns:1fr;gap:35px}.feature-visual{height:340px;max-width:440px}.feature-copy{order:-1}.check-list{grid-template-columns:1fr}.process{grid-template-columns:1fr 1fr}.gallery{grid-template-columns:1fr}.gallery-card{height:300px}.systems{grid-template-columns:1fr}.contact-box{padding:38px 20px}.contact-mini{gap:13px;flex-direction:column}.footer-inner{flex-direction:column;text-align:center}.wa-float{width:52px;height:52px;bottom:15px;left:15px}}
+    @media(max-width:380px){.hero h1{font-size:36px}.hero-actions .btn{width:100%}.process{grid-template-columns:1fr}.stats{grid-template-columns:1fr}.hero-visual{height:330px}}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+  </style>
+</head>
+<body>
+  <div class="intro-screen" id="introScreen" aria-hidden="true">
+    <div class="intro-inner"><div class="intro-emblem">A</div><div class="intro-name">ADHAM MOHAMED</div><div class="intro-sub">CAFE MANAGEMENT & DESIGN</div><div class="intro-line"></div></div>
+  </div>
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <div class="ambient-glow" aria-hidden="true"></div>
+  <header class="nav-wrap" id="navbar">
+    <div class="container nav">
+      <a class="brand" href="#home" aria-label="العودة للرئيسية"><span class="brand-mark">A</span><span>ADHAM MOHAMED<small>CAFE MANAGEMENT</small></span></a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#about">عنّي</a><a href="#services">الخدمات</a><a href="#process">طريقة العمل</a><a href="#gallery">التصميم</a><a href="#systems">الأنظمة</a><a href="#contact">تواصل</a>
+      </nav>
+      <a class="nav-cta" href="https://wa.me/201140907171" target="_blank" rel="noopener">ابدأ مشروعك <span>↗</span></a>
+      <button class="menu-btn" id="menuBtn" aria-label="فتح القائمة" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">CAFE BUSINESS • EGYPT</span>
+          <h1>مشروع الكافيه<br><span>يبدأ بفكرة…</span> وينجح بإدارة.</h1>
+          <p>من أول خطوة في تأسيس الكافيه، لاختيار المكان وتصميمه، لحد التشغيل والإدارة اليومية — بنبني معاك مشروع متكامل على أرض الواقع، بتفاصيل مدروسة وشكل يليق بطموحك.</p>
+          <div class="hero-actions">
+            <a class="btn" href="https://wa.me/201140907171?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D8%A3%D8%AF%D9%87%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%AA%D8%A3%D8%B3%D9%8A%D8%B3%20%D9%88%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9%20%D9%83%D8%A7%D9%81%D9%8A%D9%87." target="_blank" rel="noopener">ناقش فكرتك على واتساب <span>↗</span></a>
+            <a class="btn secondary" href="#services">اكتشف الخدمات <span>↓</span></a>
+          </div>
+          <div class="hero-note"><strong>05+</strong><span>سنوات خبرة في مجال<br>إدارة وتشغيل الكافيهات</span></div>
+        </div>
+        <div class="hero-visual">
+          <div class="orbit"></div>
+          <div class="hero-frame"><img src="https://files.catbox.moe/yyes06.jfif" alt="صورة تعبر عن هوية وخدمات المشروع" fetchpriority="high"></div>
+          <div class="hero-stamp"><b>FROM ZERO</b><span>TO A RUNNING BUSINESS</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head center reveal"><span class="eyebrow">WHO WE ARE</span><h2>مش مجرد تجهيز مكان…<br><span class="gold">إحنا بنأسس بيزنس.</span></h2><p>سواء عندك محل بالفعل أو لسه معاك فكرة ورأس مال وبتدور تبدأ صح، هنساعدك تحول الفكرة لمشروع كافيه واضح المعالم، جاهز للتشغيل وقابل للاستمرار.</p></div>
+        <div class="stats reveal">
+          <div class="stat"><strong>5+ سنين</strong><span>خبرة في المجال</span></div>
+          <div class="stat"><strong>360°</strong><span>من الفكرة للتشغيل والإدارة</span></div>
+          <div class="stat"><strong>24/7</strong><span>متابعة وتشغيل وفق نظام متفق عليه</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head reveal"><span class="eyebrow">WHAT WE DO</span><h2>كل تفاصيل الكافيه،<br><span class="gold">في إيد أمينة.</span></h2><p>خدمات متكاملة تساعدك تبدأ على أساس سليم، وتدير مشروعك باحتراف بدل العشوائية والتجربة المكلفة.</p></div>
+        <div class="services">
+          <article class="service reveal"><div class="service-icon">✦</div><h3>تأسيس من الصفر</h3><p>دراسة الفكرة والميزانية، اختيار وتجهيز المكان، تحديد الاحتياجات وخطة الانطلاق خطوة بخطوة.</p></article>
+          <article class="service reveal delay1"><div class="service-icon">⌂</div><h3>إدارة وتشغيل الكافيه</h3><p>تنظيم التشغيل اليومي، توزيع المسؤوليات، متابعة الأداء، ووضع إجراءات واضحة لفريق العمل.</p></article>
+          <article class="service reveal delay2"><div class="service-icon">◷</div><h3>متابعة على مدار الساعة</h3><p>نظام متابعة وتشغيل مستمر حسب طبيعة المشروع والاتفاق، لضمان وضوح المسؤوليات وسير العمل.</p></article>
+          <article class="service reveal"><div class="service-icon">⌘</div><h3>تصميم المكان والديكور</h3><p>تصميم تجربة المكان من أصغر تفصيلة لأكبر عنصر؛ توزيع المساحات، الإضاءة، الألوان والهوية.</p></article>
+          <article class="service reveal delay1"><div class="service-icon">▤</div><h3>تجهيز الأنظمة</h3><p>ترشيح وتجهيز أنظمة الكاشير والإدارة المناسبة لطبيعة نشاطك، ومساعدتك في تنظيم بيانات التشغيل.</p></article>
+          <article class="service reveal delay2"><div class="service-icon">↗</div><h3>تطوير وتحسين المشروع</h3><p>مراجعة طريقة العمل، اكتشاف نقاط التحسين، وتطوير تجربة العميل وجودة الخدمة باستمرار.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="feature">
+      <div class="container split">
+        <div class="feature-visual reveal"><img src="https://files.catbox.moe/yrxc40.jfif" alt="مثال لتصميم داخلي لكافيه" loading="lazy"><div class="feature-tag"><b>EVERY DETAIL</b><span>MATTERS IN YOUR SPACE</span></div></div>
+        <div class="feature-copy reveal">
+          <span class="eyebrow">SPACE & EXPERIENCE</span><h2>تصميم يخلّي العميل<br><span class="gold">يحب يرجع تاني.</span></h2>
+          <p>شكل المكان مش رفاهية؛ هو جزء من تجربة العميل وهوية البراند. بنهتم بالتفاصيل الصغيرة قبل الكبيرة علشان كل عنصر يخدم الشكل والراحة وطريقة التشغيل.</p>
+          <div class="check-list"><div class="check"><i>✓</i><span>توزيع المساحات والحركة</span></div><div class="check"><i>✓</i><span>اختيار الألوان والخامات</span></div><div class="check"><i>✓</i><span>الإضاءة والأجواء</span></div><div class="check"><i>✓</i><span>تفاصيل الديكور والهوية</span></div><div class="check"><i>✓</i><span>تنسيق منطقة الخدمة</span></div><div class="check"><i>✓</i><span>الشكل العملي والجمالي</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="process">
+      <div class="container">
+        <div class="section-head center reveal"><span class="eyebrow">THE ROADMAP</span><h2>رحلتك من الفكرة <span class="gold">للافتتاح.</span></h2><p>كل مرحلة ليها خطوات واضحة، وهنمشي معاك حسب احتياج مشروعك وميزانيتك.</p></div>
+        <div class="process">
+          <article class="step reveal"><h3>نفهم فكرتك</h3><p>نتكلم عن نوع الكافيه، المكان، الجمهور المستهدف والميزانية المتاحة.</p></article>
+          <article class="step reveal delay1"><h3>نخطط ونجهّز</h3><p>نحدد الأولويات والتجهيزات والتصميم وخطة التشغيل المناسبة.</p></article>
+          <article class="step reveal delay2"><h3>نبدأ التشغيل</h3><p>نرتب فريق العمل والأنظمة والإجراءات ونجهز تجربة الافتتاح.</p></article>
+          <article class="step reveal delay3"><h3>نتابع ونطوّر</h3><p>متابعة الأداء وتحسين التشغيل والتفاصيل حسب احتياجات المشروع.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="gallery">
+      <div class="container">
+        <div class="section-head reveal"><span class="eyebrow">DESIGN INSPIRATION</span><h2>المكان ليه شخصية…<br><span class="gold">وإحنا بنرسمها.</span></h2><p>أمثلة بصرية للإلهام وتوضيح اتجاهات التصميم والديكور. التصميم النهائي بيتحدد حسب مساحة المكان وميزانيتك وهويتك.</p></div>
+        <div class="gallery">
+          <div class="gallery-card reveal"><img src="https://files.catbox.moe/yrxc40.jfif" alt="إلهام تصميم كافيه" loading="lazy"><div class="gallery-label"><b>Modern Café Design</b><span>تصميم عصري بتفاصيل مدروسة</span></div></div>
+          <div class="gallery-card reveal delay1"><img src="https://files.catbox.moe/77w7eu.jfif" alt="مثال آخر لديكور كافيه" loading="lazy"><div class="gallery-label"><b>Interior Details</b><span>هوية المكان تبدأ من التفاصيل</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="systems">
+      <div class="container">
+        <div class="section-head center reveal"><span class="eyebrow">SMART SYSTEMS</span><h2>إدارة أذكى…<span class="gold"> وسيطرة أوضح.</span></h2><p>الأنظمة المناسبة بتفرق في سرعة الخدمة، متابعة المبيعات وتنظيم الشغل. قسم الأنظمة والتقنيات بإدارة Anas Mohamed.</p></div>
+        <div class="systems">
+          <article class="system-card reveal"><div class="sys-icon">▣</div><h3>أنظمة كاشير POS</h3><p>أنظمة لتنظيم الطلبات والفواتير والمبيعات، ومتابعة الشغل اليومي بصورة أوضح حسب احتياج الكافيه.</p><div class="owner">SYSTEMS • ANAS MOHAMED</div><a href="https://wa.me/201157176759?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D8%A3%D9%86%D8%A7%20%D9%85%D9%87%D8%AA%D9%85%20%D8%A8%D9%86%D8%B8%D8%A7%D9%85%20%D9%83%D8%A7%D8%B4%D9%8A%D8%B1%20%D9%84%D9%84%D9%83%D8%A7%D9%81%D9%8A%D9%87." target="_blank" rel="noopener">تواصل بخصوص الكاشير ↗</a></article>
+          <article class="system-card reveal delay1"><div class="sys-icon">⚙</div><h3>أنظمة إدارة مخصصة</h3><p>حلول وأنظمة أخرى تساعدك تنظم تفاصيل مشروعك، مع تحديد النظام الأنسب بناءً على طبيعة نشاطك.</p><div class="owner">SYSTEMS & MANAGEMENT • ANAS MOHAMED</div><a href="https://wa.me/201157176759?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%D8%8C%20%D9%85%D9%87%D8%AA%D9%85%20%D8%A8%D8%A3%D9%86%D8%B8%D9%85%D8%A9%20%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D9%83%D8%A7%D9%81%D9%8A%D9%87%D8%A7%D8%AA." target="_blank" rel="noopener">اسأل عن الأنظمة ↗</a></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container">
+        <div class="contact-box reveal">
+          <span class="eyebrow">LET'S BUILD YOUR CAFE</span>
+          <h2>معاك فكرة؟ <span class="gold">خلّينا نبدأ.</span></h2>
+          <p>ابعتلنا على واتساب واحكيلنا عن مشروعك أو ميزانيتك أو حتى لو لسه بتفكر. هنتكلم معاك في التفاصيل ونوضحلك الخطوات المناسبة.</p>
+          <div class="contact-actions"><a class="btn" href="https://wa.me/201140907171?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D8%A3%D8%AF%D9%87%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%A8%D8%AF%D8%A3%20%D9%85%D8%B4%D8%B1%D9%88%D8%B9%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20%D9%88%D8%A3%D8%B9%D8%B1%D9%81%20%D8%A7%D9%84%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84." target="_blank" rel="noopener">واتساب أدهم محمد بيومي ↗</a><a class="btn secondary" href="https://wa.me/201157176759" target="_blank" rel="noopener">واتساب Anas Mohamed ↗</a></div>
+          <div class="contact-mini"><span>إدارة الكافيهات: <b>01140907171</b></span><span>الأنظمة والكاشير: <b>01157176759</b></span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="container footer-inner"><span class="footer-brand">ADHAM MOHAMED • CAFE MANAGEMENT</span><span>تأسيس • تصميم • تشغيل • إدارة • أنظمة</span><span>© <span id="year"></span> جميع الحقوق محفوظة</span></div></footer>
+  <a class="wa-float" href="https://wa.me/201140907171" target="_blank" rel="noopener" aria-label="تواصل واتساب">◉</a>
+  <script>
+    (() => {
+      const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const finePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+      const navbar = document.getElementById('navbar');
+      const menuBtn = document.getElementById('menuBtn');
+      const navLinks = document.getElementById('navLinks');
+      const progress = document.getElementById('scrollProgress');
+      const intro = document.getElementById('introScreen');
+      let scrollTicking = false;
+
+      // Cinematic intro: short, skippable, and never blocks page access.
+      const hideIntro = () => intro && intro.classList.add('done');
+      if (intro) {
+        if (reduceMotion) hideIntro();
+        else {
+          window.addEventListener('load', () => setTimeout(hideIntro, 1050), { once: true });
+          setTimeout(hideIntro, 2400);
+          intro.addEventListener('click', hideIntro, { once: true });
+        }
+      }
+
+      // Mobile navigation.
+      menuBtn.addEventListener('click', () => {
+        const opened = navLinks.classList.toggle('open');
+        menuBtn.setAttribute('aria-expanded', String(opened));
+        menuBtn.textContent = opened ? '×' : '☰';
+      });
+      navLinks.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+        navLinks.classList.remove('open');
+        menuBtn.setAttribute('aria-expanded', 'false');
+        menuBtn.textContent = '☰';
+      }));
+
+      // Scroll effects are batched into one animation frame.
+      const updateScroll = () => {
+        const max = document.documentElement.scrollHeight - window.innerHeight;
+        const ratio = max > 0 ? window.scrollY / max : 0;
+        navbar.classList.toggle('scrolled', window.scrollY > 30);
+        if (progress) progress.style.width = (ratio * 100) + '%';
+        scrollTicking = false;
+      };
+      window.addEventListener('scroll', () => {
+        if (!scrollTicking) {
+          scrollTicking = true;
+          requestAnimationFrame(updateScroll);
+        }
+      }, { passive: true });
+      updateScroll();
+
+      // Reveal-on-scroll, with a graceful fallback for older browsers.
+      const revealItems = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window && !reduceMotion) {
+        const observer = new IntersectionObserver(entries => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12, rootMargin: '0px 0px -35px 0px' });
+        revealItems.forEach((el, i) => {
+          if (i % 3 === 1) el.classList.add('from-left');
+          else if (i % 3 === 2) el.classList.add('from-right');
+          observer.observe(el);
+        });
+      } else {
+        revealItems.forEach(el => el.classList.add('visible'));
+      }
+
+      // Desktop-only pointer glow and subtle 3D card response.
+      if (finePointer && !reduceMotion) {
+        let pointerFrame = false;
+        document.addEventListener('pointermove', event => {
+          if (pointerFrame) return;
+          pointerFrame = true;
+          requestAnimationFrame(() => {
+            document.body.style.setProperty('--pointer-x', event.clientX + 'px');
+            document.body.style.setProperty('--pointer-y', event.clientY + 'px');
+            pointerFrame = false;
+          });
+        }, { passive: true });
+
+        document.querySelectorAll('.service, .system-card').forEach(card => {
+          card.addEventListener('pointermove', event => {
+            const rect = card.getBoundingClientRect();
+            const x = event.clientX - rect.left;
+            const y = event.clientY - rect.top;
+            card.style.setProperty('--mx', x + 'px');
+            card.style.setProperty('--my', y + 'px');
+            if (window.innerWidth > 1100) {
+              const rx = ((y / rect.height) - .5) * -3;
+              const ry = ((x / rect.width) - .5) * 4;
+              card.style.transform = `perspective(900px) rotateX(${rx}deg) rotateY(${ry}deg) translateY(-5px)`;
+            }
+          });
+          card.addEventListener('pointerleave', () => card.style.transform = '');
+        });
+
+        const heroFrame = document.querySelector('.hero-frame');
+        const heroVisual = document.querySelector('.hero-visual');
+        if (heroFrame && heroVisual && window.innerWidth > 900) {
+          heroVisual.addEventListener('pointermove', event => {
+            const r = heroVisual.getBoundingClientRect();
+            const x = (event.clientX - r.left) / r.width - .5;
+            const y = (event.clientY - r.top) / r.height - .5;
+            heroFrame.style.transform = `perspective(1000px) rotateY(${x * 5}deg) rotateX(${y * -5}deg)`;
+          });
+          heroVisual.addEventListener('pointerleave', () => heroFrame.style.transform = '');
+        }
+      }
+
+      document.getElementById('year').textContent = new Date().getFullYear();
+    })();
+  </script>
+</body>
+</html>
